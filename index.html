@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- the website title -->
+    <title>Hui | Architecture Portfolio</title>
+    <meta name="description" content="Architecture portfolio of Aisha Tang (Deng Xue Hui).">
+    <meta name="theme-color" content="#030303">
+    <link href="style (1).css" type="text/css" rel="stylesheet">
+    <script src="main.js" defer></script>
+</head>
+
+<body class="dark-top">
+    <header class="site-header">
+        <a class="logo" href="index.html">Hui.</a>
+        <span class="clock" aria-live="off"></span>
+        <button class="btn" id="menu-btn" aria-expanded="false" aria-controls="menu">Index</button>
+    </header>
+
+    <!-- rotating project carousel: add a chip for each new project (main.js repeats them to loop) -->
+    <nav class="rail" aria-label="Projects">
+        <div class="track">
+            <a class="chip" href="legacy-link.html"><i style="background-image:url(image/legacy-link.jpg)"></i>Legacy Link</a>
+            <a class="chip" href="sembawang-masterplan.html"><i style="background-image:url(image/sembawang-masterplan.jpg)"></i>Sembawang Masterplan</a>
+            <a class="chip" href="modu.html"><i style="background-image:url(image/modu.jpg)"></i>MODU</a>
+            <a class="chip" href="sonoko.html"><i style="background-image:url(image/sonoko.jpg)"></i>Sonoko</a>
+            <a class="chip" href="tangle.html"><i style="background-image:url(image/tangle.jpg)"></i>Tangle</a>
+        </div>
+    </nav>
+
+    <div class="menu" id="menu">
+        <nav aria-label="Archive index">
+            <a href="index.html"><span>01</span>Home</a>
+            <a href="index.html#work"><span>02</span>Work</a>
+            <a href="legacy-link.html"><span>03</span>Legacy Link</a>
+            <a href="sembawang-masterplan.html"><span>04</span>Sembawang Masterplan</a>
+            <a href="modu.html"><span>05</span>MODU</a>
+            <a href="sonoko.html"><span>06</span>Sonoko</a>
+            <a href="tangle.html"><span>07</span>Tangle</a>
+            <a href="index.html#about"><span>08</span>About</a>
+            <a href="index.html#documents"><span>09</span>Documents</a>
+            <a href="index.html#contact"><span>10</span>Contact</a>
+        </nav>
+        <p class="hint">Up and down to move, enter to open, esc to close, ? for shortcuts</p>
+    </div>
+    <div class="help" hidden>I opens the index. Up and down move through it. Esc closes. ? shows this.</div>
+
+    <!-- THE LILY INTRO: driven by scroll (see main.js). It ends as the first project (Legacy Link), then the cream page continues. -->
+    <section class="intro" id="top" aria-label="Introduction">
+        <div class="pin">
+            <!-- the four images around the lily (blurry until they come into focus): Sembawang Masterplan, MODU, Sonoko, Tangle. Swap the files in the image folder to change them. -->
+            <figure class="shot s1"><img src="image/20261209 sembawang masterplan.png""></figure>
+            <figure class="shot s2"><img src="image/20261209 modu image.png" alt=""></figure>
+            <figure class="shot s3"><img src="image/render of reflection pod.png" alt=""></figure>
+            <figure class="shot s4"><img src="image/20261118 bird eye view.png" alt=""></figure>
+            <!-- the core project image: it becomes the first project and is clickable -->
+            <a class="shot key" href="legacy-link.html" aria-label="Open the Legacy Link project" tabindex="-1"><img src="image/20261209 legacy link opening shot.png" alt="Legacy Link: terracotta fin-clad pavilion volumes raised on timber columns, with white-railed ramps beneath"></a>
+
+            <div class="lily" aria-hidden="true">
+                <div class="holo"><video src="image/lily-hologram.mp4?v=2" muted playsinline preload="auto" tabindex="-1"></video></div>
+            </div>
+
+            <div class="copy">
+                <!-- EDIT: the quote text lives in main.js (QUOTES[0]); this is the no-JS fallback -->
+                <p class="quote" id="quote">A quote about architecture goes here.</p>
+                <h1 class="name" id="name">Aisha Tang Bte Muhd Taufiq Tang (Deng Xue Hui)</h1>
+            </div>
+
+            <div class="proj">
+                <div class="wrap proj-in">
+                    <div>
+                        <p class="note">01 · 2025</p>
+                        <h2>Legacy Link</h2>
+                    </div>
+                    <div>
+                        <!-- edit this summary -->
+                        <p>One line about Legacy Link goes here.</p>
+                        <a class="pill" href="legacy-link.html">View project</a>
+                    </div>
+                </div>
+            </div>
+            <span class="cue">Scroll</span>
+        </div>
+    </section>
+
+    <main>
+        <section id="work">
+            <div class="wrap">
+                <h2>More work.</h2>
+                <ul class="rows">
+                    <li><a class="row" href="sembawang-masterplan.html"><span class="n">Sembawang Masterplan</span><span>2025</span></a></li>
+                    <li><a class="row" href="modu.html"><span class="n">MODU</span><span>2025</span></a></li>
+                    <li><a class="row" href="sonoko.html"><span class="n">Sonoko</span><span>2025</span></a></li>
+                    <li><a class="row" href="tangle.html"><span class="n">Tangle</span><span>2025</span></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="wrap about-grid">
+                <div class="portrait">Your photo</div>
+                <div>
+                    <h2>About.</h2>
+                    <div style="margin-top:1.5rem;max-width:36rem">
+                        <!-- placeholder: we will develop this next -->
+                        <p>Write a few sentences about yourself here: where you study, what you are curious about, and what you want architecture to do for the people who use it.</p>
+                        <p style="margin-top:1rem">Add the tools you use, for example Rhino, Grasshopper and hand drawing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documents">
+            <div class="wrap">
+                <h2>For the record.</h2>
+                <ul class="rows">
+                    <li><span class="n">Résumé</span><a href="assets/resume.pdf">Download PDF</a></li>
+                    <li><span class="n">Portfolio book</span><a href="#">View</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="wrap">
+            <h2>Always glad to talk about space, drawings, or a possible studio.</h2>
+            <p class="mail"><span id="email">you@example.com</span> <button class="btn" id="copy">Copy</button></p>
+            <div class="links"><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+            <small>&copy; <span id="year">2026</span> Hui Tang</small>
+        </div>
+    </footer>
+</body>
+
+</html>
